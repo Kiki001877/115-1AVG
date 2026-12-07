@@ -52,41 +52,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - HAHAHAHAHAHAH
+      - "\u6B38!\u8981\u4E0D\u8981\u6253\u904A\u6232"
+      - 
+      - "\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
-      strings:
-      - CharacterOff
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 4
-      debugIndex: 4
-      strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - HIHIHIHIHIHIHIHIHIH
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 5
-      debugIndex: 5
-      strings:
-      - BgOff
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
       strings:
       - Character
       - "\u7537\u958B\u5FC3"
@@ -96,34 +69,120 @@ MonoBehaviour:
       - 
       - 
       - 
-      - AAAAAAAAA
+      - "\u597D\u554A!\u6211\u4E00\u5B9A\u6703\u8D0F!"
+      - 
+      - "\u753701"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
-      strings:
-      - Bg
-      - "\u8857"
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 4
+      debugIndex: 5
       strings:
       - Character
-      - "\u5973\u958B\u5FC3"
+      - "\u5973\u751F\u6C23"
       - 
       - "\u5DE6\u908A"
       - 
       - 
       - 
       - 
-      - HHHHHH
+      - "\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
+      - 
+      - "\u597302"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 6
+      strings:
+      - Character
+      - "\u7537\u751F\u6C23"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!"
+      - 
+      - "\u753702"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 8
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 10
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 11
+      strings:
+      - Character
+      - "\u5973\u751F\u6C23"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u660E\u660E\u5C31\u662F\u4F60\u592A\u721B!"
+      - 
+      - "\u597303"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 9
+      debugIndex: 12
+      strings:
+      - Bg
+      - "\u8857"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 13
+      strings:
+      - Character
+      - "\u7537\u751F\u6C23"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u624D\u662F\u8C6C\u968A\u53CB"
+      - 
+      - "\u753703"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 14
+      strings:
+      - Character
+      - "\u5973\u751F\u6C23"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u54FC!\u4E0D\u8DDF\u4F60\u73A9\u4E86"
+      - 
+      - "\u597304"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
       debugIndex: 18
       strings:
       - EndScenario
@@ -132,7 +191,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 190
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
     entityIndexTbl: 
@@ -170,7 +229,7 @@ MonoBehaviour:
       debugIndex: 1
       strings:
       - "\u5973\u958B\u5FC3"
-      - "\u5973\u540C\u5B78"
+      - "\u59B9\u59B9"
       - "\u958B\u5FC3"
       - 
       - 
@@ -179,6 +238,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u5973\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5973\u958B\u5FC3\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -186,7 +253,7 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - "\u5973\u751F\u6C23"
-      - "\u5973\u540C\u5B78"
+      - "\u59B9\u59B9"
       - "\u751F\u6C23"
       - 
       - 
@@ -195,6 +262,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u5973\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5973\u751F\u6C23\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -202,7 +277,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - "\u7537\u958B\u5FC3"
-      - "\u7537\u540C\u5B78"
+      - "\u54E5\u54E5"
       - "\u958B\u5FC3"
       - 
       - 
@@ -211,6 +286,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u7537\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u7537\u958B\u5FC3\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -218,7 +301,7 @@ MonoBehaviour:
       debugIndex: 4
       strings:
       - "\u7537\u751F\u6C23"
-      - "\u7537\u540C\u5B78"
+      - "\u54E5\u54E5"
       - "\u751F\u6C23"
       - 
       - 
@@ -227,12 +310,20 @@ MonoBehaviour:
       - .5
       - 
       - "\u7537\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u7537\u751F\u6C23\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 218
+    textLength: 250
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
   - rows:
@@ -681,41 +772,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - HAHAHAHAHAHAH
+      - "\u6B38!\u8981\u4E0D\u8981\u6253\u904A\u6232"
+      - 
+      - "\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
-      strings:
-      - CharacterOff
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 4
-      debugIndex: 4
-      strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - HIHIHIHIHIHIHIHIHIH
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 5
-      debugIndex: 5
-      strings:
-      - BgOff
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
       strings:
       - Character
       - "\u7537\u958B\u5FC3"
@@ -725,30 +789,62 @@ MonoBehaviour:
       - 
       - 
       - 
-      - AAAAAAAAA
+      - "\u597D\u554A!\u6211\u4E00\u5B9A\u6703\u8D0F!"
+      - 
+      - "\u753701"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
-      strings:
-      - Bg
-      - "\u8857"
-      isEmpty: 0
+    - rowIndex: 4
+      debugIndex: 4
+      strings: []
+      isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 5
+      debugIndex: 5
       strings:
       - Character
-      - "\u5973\u958B\u5FC3"
+      - "\u5973\u751F\u6C23"
       - 
       - "\u5DE6\u908A"
       - 
       - 
       - 
       - 
-      - HHHHHH
+      - "\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
+      - 
+      - "\u597302"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Character
+      - "\u7537\u751F\u6C23"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!"
+      - 
+      - "\u753702"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -760,32 +856,68 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 10
       debugIndex: 10
-      strings: []
-      isEmpty: 1
+      strings:
+      - BgOff
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 11
       debugIndex: 11
-      strings: []
-      isEmpty: 1
+      strings:
+      - Character
+      - "\u5973\u751F\u6C23"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u660E\u660E\u5C31\u662F\u4F60\u592A\u721B!"
+      - 
+      - "\u597303"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 12
       debugIndex: 12
-      strings: []
-      isEmpty: 1
+      strings:
+      - Bg
+      - "\u8857"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 13
       debugIndex: 13
-      strings: []
-      isEmpty: 1
+      strings:
+      - Character
+      - "\u7537\u751F\u6C23"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u624D\u662F\u8C6C\u968A\u53CB"
+      - 
+      - "\u753703"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 14
       debugIndex: 14
-      strings: []
-      isEmpty: 1
+      strings:
+      - Character
+      - "\u5973\u751F\u6C23"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u54FC!\u4E0D\u8DDF\u4F60\u73A9\u4E86"
+      - 
+      - "\u597304"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 15
@@ -815,6 +947,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 190
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}

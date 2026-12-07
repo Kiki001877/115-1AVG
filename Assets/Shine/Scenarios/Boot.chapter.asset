@@ -48,7 +48,7 @@ MonoBehaviour:
       debugIndex: 1
       strings:
       - "\u5973\u958B\u5FC3"
-      - "\u5973\u540C\u5B78"
+      - "\u59B9\u59B9"
       - "\u958B\u5FC3"
       - 
       - 
@@ -57,6 +57,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u5973\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5973\u958B\u5FC3\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -64,7 +72,7 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - "\u5973\u751F\u6C23"
-      - "\u5973\u540C\u5B78"
+      - "\u59B9\u59B9"
       - "\u751F\u6C23"
       - 
       - 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u5973\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5973\u751F\u6C23\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -80,7 +96,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - "\u7537\u958B\u5FC3"
-      - "\u7537\u540C\u5B78"
+      - "\u54E5\u54E5"
       - "\u958B\u5FC3"
       - 
       - 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u7537\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u7537\u958B\u5FC3\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -96,7 +120,7 @@ MonoBehaviour:
       debugIndex: 4
       strings:
       - "\u7537\u751F\u6C23"
-      - "\u7537\u540C\u5B78"
+      - "\u54E5\u54E5"
       - "\u751F\u6C23"
       - 
       - 
@@ -105,12 +129,20 @@ MonoBehaviour:
       - .5
       - 
       - "\u7537\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u7537\u751F\u6C23\u5DEE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 218
+    textLength: 250
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
   - rows:
