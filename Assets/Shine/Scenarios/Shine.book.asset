@@ -86,7 +86,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
+      - "<color=#CE0000>\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
       - 
       - "\u597302"
       isEmpty: 0
@@ -103,28 +103,28 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!"
+      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!<color=#CE0000>"
       - 
       - "\u753702"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 6
-      debugIndex: 8
+      debugIndex: 7
       strings:
       - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 7
-      debugIndex: 10
+      debugIndex: 9
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 8
-      debugIndex: 11
+      debugIndex: 10
       strings:
       - Character
       - "\u5973\u751F\u6C23"
@@ -159,7 +159,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4F60\u624D\u662F\u8C6C\u968A\u53CB"
+      - "\u4F60\u624D\u662F<color=#CE0000>\u8C6C\u968A\u53CB"
       - 
       - "\u753703"
       isEmpty: 0
@@ -176,22 +176,63 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u54FC!\u4E0D\u8DDF\u4F60\u73A9\u4E86"
+      - "<color=#CE0000>\u54FC!<color=#FCFCFC>\u4E0D\u8DDF\u4F60\u73A9\u4E86"
       - 
       - "\u597304"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 12
+      debugIndex: 16
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 17
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
       debugIndex: 18
       strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 19
+      strings:
       - EndScenario
+      - '#8F4586'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 20
+      strings:
+      - FadeOut
+      - black
+      - 
+      - 
+      - 
+      - 
+      - 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 272
+    textLength: 398
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
     entityIndexTbl: 
@@ -379,9 +420,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 130
+    textLength: 141
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
   - rows:
@@ -812,7 +868,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
+      - "<color=#CE0000>\u554A!\u6211\u5011\u53C8\u8F38\u4E86"
       - 
       - "\u597302"
       isEmpty: 0
@@ -829,7 +885,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!"
+      - "\u90FD\u662F\u4F60\u5BB3\u7684\u5566!<color=#CE0000>"
       - 
       - "\u753702"
       isEmpty: 0
@@ -837,32 +893,26 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 7
       debugIndex: 7
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
       strings:
       - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 8
+      debugIndex: 8
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - Character
       - "\u5973\u751F\u6C23"
@@ -876,6 +926,12 @@ MonoBehaviour:
       - 
       - "\u597303"
       isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings: []
+      isEmpty: 1
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 12
@@ -897,7 +953,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4F60\u624D\u662F\u8C6C\u968A\u53CB"
+      - "\u4F60\u624D\u662F<color=#CE0000>\u8C6C\u968A\u53CB"
       - 
       - "\u753703"
       isEmpty: 0
@@ -914,7 +970,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u54FC!\u4E0D\u8DDF\u4F60\u73A9\u4E86"
+      - "<color=#CE0000>\u54FC!<color=#FCFCFC>\u4E0D\u8DDF\u4F60\u73A9\u4E86"
       - 
       - "\u597304"
       isEmpty: 0
@@ -928,25 +984,54 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 16
       debugIndex: 16
-      strings: []
-      isEmpty: 1
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 17
       debugIndex: 17
-      strings: []
-      isEmpty: 1
+      strings:
+      - WaitInput
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 18
       debugIndex: 18
       strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings:
       - EndScenario
+      - '#8F4586'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - FadeOut
+      - black
+      - 
+      - 
+      - 
+      - 
+      - 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 272
+    textLength: 398
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2c1774dcd3011964ebffa44d473b2fef, type: 3}
